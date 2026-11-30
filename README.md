@@ -20,6 +20,7 @@ Oyun tasarımında kodlamayı ve yapay zekâyı çok iyi görüyorum. Kaliteli Y
 | `merhaba.py` | Ad ve doğum yılından yaş hesaplayan ilk Python programım (Ödev 2) |
 | `PROMPTLAR.md` | YZ istemlerim ve YZ kullanım beyanım |
 | `hesaplayici.py` | Oyun karakteri DPS hesaplayıcısı (Ödev 3) |
+| `kayit_defteri.py` | BUG Zone kulübü etkinlik katılım defteri: sözlük listesi, 5 fonksiyon ve menü döngüsü (Ödev 4) |
 
 ## Bağlantılar
 
